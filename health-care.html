@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Health Care – صيدلية وخدمات تمريض منزلي</title>
+<meta name="description" content="Health Care: اطلب الأدوية والمكملات ومستحضرات التجميل، واحجز خدمات التمريض المنزلي من بيتك.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12302f;--bg:#f4faf8;--card:#fff;--teal:#0e7c74;--teal2:#0a5f59;--mist:#e1f0ec;--amber:#f2b84b;--line:#d3e4df;--mut:#587370;--on:#fff;--red:#c2410c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e5f2ef;--bg:#0c1a19;--card:#142826;--teal:#2bb3a8;--teal2:#1f8f86;--mist:#1a3532;--line:#244643;--mut:#9bb8b4;--on:#06201e;--red:#fb923c;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e5f2ef;--bg:#0c1a19;--card:#142826;--teal:#2bb3a8;--teal2:#1f8f86;--mist:#1a3532;--line:#244643;--mut:#9bb8b4;--on:#06201e;--red:#fb923c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.7;padding-bottom:76px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--teal2);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--teal2);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px}
+.brand{font-weight:800;font-size:1.2rem}.brand small{display:block;font-weight:400;font-size:.72rem;opacity:.85}
+.hb{display:flex;gap:6px}
+.hb a,.hb button{background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:10px;padding:6px 10px;font:inherit;font-size:.85rem;text-decoration:none;cursor:pointer}
+main{max-width:820px;margin:0 auto;padding:14px}
+h2{margin:6px 0 10px;font-size:1.2rem}
+input,select,textarea,button{font:inherit}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-bottom:8px}
+.btn{background:var(--teal);color:var(--on);border:0;border-radius:10px;padding:10px 16px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.btn.alt{background:var(--mist);color:var(--ink)}.btn.sm{padding:5px 12px;font-size:.85rem}.btn.wa{background:#1ea952;color:#fff}.btn.full{width:100%;margin-bottom:8px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,nav button:focus-visible,.chip:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:4px 14px;cursor:pointer}
+.chip.on{background:var(--teal);color:var(--on);border-color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;position:relative}
+.pic{height:90px;border-radius:10px;background:var(--mist);display:grid;place-items:center;font-size:2.4rem;margin-bottom:8px;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pn{font-weight:600;font-size:.93rem;min-height:2.9em}.pc{color:var(--mut);font-size:.8rem}
+.pp{font-weight:800;color:var(--teal);margin:4px 0}.pp s{color:var(--mut);font-weight:400;font-size:.8rem;margin-inline-start:6px}
+.tag{background:var(--amber);color:#3b2a00;border-radius:6px;font-size:.7rem;padding:1px 6px}
+.off{position:absolute;top:8px;inset-inline-start:8px;background:var(--red);color:#fff;border-radius:8px;font-size:.75rem;padding:0 8px;font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.note{background:var(--mist);border-radius:10px;padding:10px 12px;font-size:.88rem;margin:8px 0}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom,0px);z-index:9}
+nav button{flex:1;border:0;background:none;color:var(--mut);padding:8px 2px;font-size:.78rem;cursor:pointer}
+nav button.on{color:var(--teal);font-weight:800}nav span{display:block;font-size:1.25rem}
+.drawer{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:none}
+.drawer.open{display:block}
+.drawer>div{position:absolute;bottom:0;inset-inline:0;max-height:85%;overflow:auto;background:var(--bg);border-radius:18px 18px 0 0;padding:16px;max-width:820px;margin:auto}
+#toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:20px;z-index:30;display:none;font-size:.9rem}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.82rem}td,th{padding:5px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
+td input,td select{margin:0;padding:5px 8px;min-width:70px}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.pub{position:sticky;top:calc(env(safe-area-inset-top,0px) + 52px);z-index:8;background:var(--amber);color:#3b2a00;border-radius:12px;padding:8px 12px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Health Care<small>صيدلية · تجميل · تمريض منزلي</small></div>
+  <div class="hb"><button onclick="openContact()">اتصال</button><button onclick="location.hash='#admin'">🔒 المدير</button><a id="waA" href="#" target="_blank" rel="noopener">واتساب</a><button onclick="openCart()" aria-label="السلة">🛒 <span id="cc">0</span></button></div>
+</header>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div class="drawer" id="cart"><div id="cartBox"></div></div>
+<div id="toast" role="status"></div>
+<script type="application/json" id="state">{"c":["مكملات غذائية","أدوية","تجميل","أم وطفل","أجهزة ومستلزمات"],"p":[
+{"id":1,"n":"فيتامين سي 1000 مجم","c":"مكملات غذائية","p":120,"d":10,"m":15,"rx":0,"e":"🍊"},
+{"id":2,"n":"فيتامين د3","c":"مكملات غذائية","p":95,"d":0,"m":15,"rx":0,"e":"🌞"},
+{"id":3,"n":"أوميجا 3","c":"مكملات غذائية","p":210,"d":15,"m":15,"rx":0,"e":"🐟"},
+{"id":4,"n":"زنك ومغنيسيوم","c":"مكملات غذائية","p":140,"d":0,"m":15,"rx":0,"e":"💊"},
+{"id":5,"n":"كولاجين للبشرة والمفاصل","c":"مكملات غذائية","p":350,"d":20,"m":15,"rx":0,"e":"🧪"},
+{"id":6,"n":"باراسيتامول 500 مجم","c":"أدوية","p":25,"d":0,"m":10,"rx":0,"e":"💊"},
+{"id":7,"n":"أملاح معالجة الجفاف","c":"أدوية","p":15,"d":0,"m":10,"rx":0,"e":"🧂"},
+{"id":8,"n":"مضاد حموضة","c":"أدوية","p":45,"d":0,"m":10,"rx":0,"e":"🥛"},
+{"id":9,"n":"شراب للكحة","c":"أدوية","p":60,"d":5,"m":10,"rx":0,"e":"🍯"},
+{"id":10,"n":"جل مسكن موضعي","c":"أدوية","p":55,"d":0,"m":10,"rx":0,"e":"🧴"},
+{"id":11,"n":"مضاد حيوي (بروشتة)","c":"أدوية","p":90,"d":0,"m":8,"rx":1,"e":"📄"},
+{"id":12,"n":"كريم ترطيب للبشرة","c":"تجميل","p":180,"d":10,"m":20,"rx":0,"e":"🧴"},
+{"id":13,"n":"واقي شمس SPF50","c":"تجميل","p":260,"d":15,"m":20,"rx":0,"e":"☀️"},
+{"id":14,"n":"شامبو للشعر الجاف","c":"تجميل","p":150,"d":0,"m":18,"rx":0,"e":"🧼"},
+{"id":15,"n":"غسول للوجه","c":"تجميل","p":130,"d":0,"m":20,"rx":0,"e":"🫧"},
+{"id":16,"n":"سيروم فيتامين سي","c":"تجميل","p":320,"d":20,"m":20,"rx":0,"e":"✨"},
+{"id":17,"n":"حفاضات أطفال","c":"أم وطفل","p":280,"d":0,"m":12,"rx":0,"e":"🧷"},
+{"id":18,"n":"كريم سلخات الأطفال","c":"أم وطفل","p":70,"d":0,"m":15,"rx":0,"e":"👶"},
+{"id":19,"n":"لبن أطفال","c":"أم وطفل","p":310,"d":5,"m":8,"rx":0,"e":"🍼"},
+{"id":20,"n":"جهاز قياس ضغط","c":"أجهزة ومستلزمات","p":750,"d":10,"m":12,"rx":0,"e":"🩺"},
+{"id":21,"n":"جهاز قياس سكر","c":"أجهزة ومستلزمات","p":480,"d":0,"m":12,"rx":0,"e":"🩸"},
+{"id":22,"n":"ترمومتر رقمي","c":"أجهزة ومستلزمات","p":90,"d":0,"m":15,"rx":0,"e":"🌡️"},
+{"id":23,"n":"كمامات طبية (علبة)","c":"أجهزة ومستلزمات","p":40,"d":0,"m":15,"rx":0,"e":"😷"}],
+"s":[{"id":1,"n":"سحب تحاليل منزلي","p":100,"d":0,"t":"سحب عينة دم في بيتك وتوصيلها للمعمل"},{"id":2,"n":"تركيب كانيولا","p":80,"d":0,"t":"تركيب بأدوات معقمة"},{"id":3,"n":"حقن عضل أو وريد","p":60,"d":0,"t":"بتعليمات الطبيب وبروشتة"},{"id":4,"n":"قياس ضغط وسكر","p":40,"d":0,"t":"قياس ومتابعة في المنزل"},{"id":5,"n":"تغيير على الجروح","p":100,"d":0,"t":"تنظيف وتغيير الضماد"}]}</script>
+<script>
+const WA='201062495318',PH=['01062495318','01110380308'],ADM=['ahmed','jana0110'];
+const STATUS=['جديد','قيد التجهيز','في الطريق','تم التسليم','ملغي'];
+const TIPS=['اشرب ماء كفاية خلال اليوم، خصوصاً في الجو الحار.','لا توقف المضاد الحيوي من نفسك قبل ما تخلص الجرعة اللي كتبها الطبيب.','احفظ الأدوية بعيداً عن الحرارة والرطوبة وبعيداً عن الأطفال.','اسأل الصيدلي عن التداخل بين أدويتك قبل ما تضيف أي دواء أو مكمل.'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){toast('مساحة التخزين امتلأت')}}};
+const money=n=>Number(n).toLocaleString('ar-EG')+' ج.م';
+const fin=p=>Math.round(p.p*(100-(p.d||0))/100);
+let S=JSON.parse($('state').textContent),orders=st.get('o',[]),user=st.get('u',null),cart=[],cat='all',q='',view='shop',msg='',dirty=false,DB=null,R={o:{},c:[]};
+let admin=false;try{admin=sessionStorage.getItem('adm')==='1'}catch(e){}
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2800)}
+function go(v){view=v;msg='';render();window.scrollTo(0,0)}
+function init(){
+  $('waA').href='https://wa.me/'+WA;
+  route();window.addEventListener('hashchange',route);
+  try{claude.use('db').then(d=>{DB=d;if(admin&&view==='admin')loadRemote()}).catch(()=>{})}catch(e){}
+}
+function route(){const m=location.hash.match(/^#t-([A-Za-z0-9]+)-(\d)$/);if(location.hash==='#admin')view='admin';else if(m){view='track';tkq=m[1].toUpperCase();tkSt=+m[2]}else if(view==='admin')view='shop';render();if(view==='admin'&&admin)loadRemote()}
+function render(){
+  const nv=[['shop','🛍️','المنتجات'],['services','🩺','التمريض'],['rx','📄','روشتة'],['track','📦','تتبع'],['account','👤','حسابي']];
+  $('nav').innerHTML=nv.map(([k,i,t])=>`<button class="${view===k?'on':''}" onclick="${k==='shop'?"if(location.hash)location.hash='';":''}go('${k}')"><span>${i}</span>${t}</button>`).join('');
+  $('app').innerHTML=V[view]();
+  if(view==='shop')drawList();
+  $('cc').textContent=cart.reduce((a,b)=>a+b.q,0);
+}
+function card(p){return `<div class="card">${p.d?`<span class="off">خصم ${p.d}%</span>`:''}<div class="pic">${p.img?`<img src="${p.img}" alt="${esc(p.n)}">`:p.e||'📦'}</div><div class="pn">${esc(p.n)}</div><div class="pc">${esc(p.c)} ${p.rx?'<span class="tag">بروشتة</span>':''}</div><div class="pp">${money(fin(p))}${p.d?`<s>${money(p.p)}</s>`:''}</div><button class="btn sm" onclick="add(${p.id})">أضف للسلة</button></div>`}
+const V={};
+V.shop=()=>`<h2>اطلب ما تحتاجه</h2><input type="search" placeholder="ابحث عن دواء أو منتج…" value="${esc(q)}" oninput="q=this.value;drawList()" aria-label="بحث">
+  <div class="chips">${['all',...S.c].map(c=>`<button class="chip ${cat===c?'on':''}" onclick="cat=this.dataset.c;render()" data-c="${esc(c)}">${c==='all'?'الكل':esc(c)}</button>`).join('')}</div>
+  <div id="poff"></div><div class="grid" id="plist"></div>`;
+function drawList(){
+  const l=S.p.filter(p=>(cat==='all'||p.c===cat)&&(p.n+p.c).includes(q.trim()));
+  const of=cat==='all'&&!q.trim()?S.p.filter(p=>p.d>0):[];
+  $('poff').innerHTML=of.length?`<h2>عروض وخصومات</h2><div class="grid">${of.map(card).join('')}</div><h2 style="margin-top:16px">كل المنتجات</h2>`:'';
+  $('plist').innerHTML=l.length?l.map(card).join(''):'<div class="note" style="grid-column:1/-1">لا توجد نتائج. جرّب كلمة أخرى أو اسأل الصيدلي على واتساب.</div>';
+}
+function add(id){const x=cart.find(c=>c.id===id);x?x.q++:cart.push({id,q:1});render();toast('تمت الإضافة للسلة')}
+function chg(id,d){const x=cart.find(c=>c.id===id);x.q+=d;if(x.q<1)cart=cart.filter(c=>c.id!==id);render();drawCart()}
+function openCart(){$('cart').classList.add('open');drawCart()}
+function closeCart(){$('cart').classList.remove('open')}
+function openContact(){$('cart').classList.add('open');$('cartBox').dataset.done='1';$('cartBox').innerHTML=`<div class="row"><h2>تواصل معنا</h2><button class="btn alt sm" onclick="closeCart()">إغلاق</button></div>${PH.map(n=>`<a class="btn full" href="tel:${n}">اتصال ${n}</a>`).join('')}<a class="btn wa full" href="https://wa.me/${WA}" target="_blank" rel="noopener">واتساب</a><div class="note">شارك موقعك من صفحة حسابي ليصلك المندوب أو الممرض بسهولة.</div>`}
+function cartTotal(){return cart.reduce((a,c)=>{const p=S.p.find(p=>p.id===c.id);return a+(p?fin(p)*c.q:0)},0)}
+function drawCart(){
+  $('cartBox').dataset.done='';
+  $('cartBox').innerHTML=`<div class="row"><h2>سلة المشتريات</h2><button class="btn alt sm" onclick="closeCart()">إغلاق</button></div>`+(cart.length?cart.map(c=>{const p=S.p.find(p=>p.id===c.id);return p?`<div class="row card" style="margin-bottom:6px"><div>${esc(p.n)}<div class="pc">${money(fin(p))}</div></div><div class="qty"><button onclick="chg(${c.id},1)" aria-label="زيادة">+</button> ${c.q} <button onclick="chg(${c.id},-1)" aria-label="نقص">−</button></div></div>`:''}).join('')+`<div class="row"><b>الإجمالي</b><b>${money(cartTotal())}</b></div><div class="note">الدفع عند الاستلام. الأدوية المميزة بكلمة بروشتة تحتاج صورة الروشتة على واتساب.</div><button class="btn full" onclick="checkout()">إتمام الطلب</button>`:'<div class="note">السلة فاضية. أضف منتجات من صفحة المنتجات.</div>');
+}
+function link(o){
+  const u=o.user,L=[`طلب جديد رقم ${o.id} (${o.type})`,`كود العميل: ${u.code}`,`الاسم: ${u.name}`,`الهاتف: ${u.phone}`,`العنوان: ${u.addr}`];
+  if(u.loc)L.push('الموقع: '+u.loc);
+  if(o.when)L.push('الموعد: '+o.when);
+  o.items.forEach(i=>L.push(`- ${i.n} × ${i.q} = ${i.p*i.q} ج.م`+(i.rx?' (بروشتة)':'')));
+  L.push('الإجمالي: '+o.total+' ج.م');
+  if(o.items.some(i=>i.rx))L.push('سأرسل صورة الروشتة في الرسالة التالية.');
+  if(o.note)L.push('ملاحظات: '+o.note);
+  return 'https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'));
+}
+function needUser(){if(user)return false;closeCart();go('account');toast('سجّل بياناتك أولاً لإتمام الطلب');return true}
+async function done(o){
+  orders.unshift(o);st.set('o',orders);cart=[];render();
+  let sent=false;
+  if(DB){try{await DB.collection('orders').doc(o.id).set(o);sent=true}catch(e){}}
+  $('cartBox').dataset.done='1';$('cart').classList.add('open');
+  $('cartBox').innerHTML=`<h2>تم تسجيل طلبك رقم ${o.id}</h2><div class="note">${sent?'وصل الطلب للمدير. ':''}آخر خطوة: اضغط الزر لإرسال تفاصيل الطلب على واتساب حتى لا ينسى أحد طلبك. سنتواصل معك للتأكيد.</div><a class="btn wa full" href="${link(o)}" target="_blank" rel="noopener">أرسل الطلب على واتساب</a><button class="btn alt full" onclick="closeCart()">إغلاق</button>`;
+}
+function newId(){return Date.now().toString(36).toUpperCase().slice(-6)}
+function checkout(){
+  if(needUser()||!cart.length)return;
+  const items=cart.map(c=>{const p=S.p.find(p=>p.id===c.id);return {n:p.n,q:c.q,p:fin(p),m:p.m||0,rx:p.rx}});
+  done({id:newId(),type:'منتجات',items,total:cartTotal(),user,status:STATUS[0],date:new Date().toLocaleDateString('ar-EG'),ts:Date.now()});
+}
+V.services=()=>`<h2>خدمات التمريض المنزلي</h2><div class="grid">${S.s.map(s=>`<div class="card">${s.d?`<span class="off">خصم ${s.d}%</span>`:''}<div class="pn" style="min-height:0;margin-top:${s.d?'18px':'0'}">${esc(s.n)}</div><div class="pc">${esc(s.t||'')}</div><div class="pp">${money(fin(s))}${s.d?`<s>${money(s.p)}</s>`:''}</div></div>`).join('')}</div>
+<h2 style="margin-top:16px">احجز موعد</h2><div class="card"><select id="sv" aria-label="الخدمة">${S.s.map(s=>`<option value="${s.id}">${esc(s.n)}</option>`).join('')}</select>
+<input id="sd" type="date" aria-label="اليوم"><input id="stm" type="time" aria-label="الساعة"><textarea id="sn" rows="2" placeholder="ملاحظات (مثال: صائم، أو تحاليل معينة)"></textarea><button class="btn" onclick="book()">احجز الخدمة</button></div>
+<div class="note">الخدمة ينفذها ممرض مرخّص. سيصل موقعك المسجل في حسابك مع الطلب.</div>`;
+function book(){
+  if(needUser())return;
+  const s=S.s.find(x=>x.id==$('sv').value),d=$('sd').value,t=$('stm').value;
+  if(!s||!d||!t){toast('اختر الخدمة واليوم والساعة');return}
+  done({id:newId(),type:'خدمة تمريضية',items:[{n:s.n,q:1,p:fin(s),m:0}],total:fin(s),user,when:d+' '+t,note:$('sn').value,status:STATUS[0],date:new Date().toLocaleDateString('ar-EG'),ts:Date.now()});
+}
+let tkq='',tkSt=null;
+const SITE='https://claude.ai/artifact/Lt27aH4fmmrkQUPCcZFkKT';
+V.rx=()=>`<h2>روشتة واستشارة</h2><div class="card"><b>إرسال روشتة</b><div class="pc">سجّل الطلب هنا ثم أرسل صورة الروشتة على واتساب. الصورة لا تُخزَّن في الموقع، حفاظاً على خصوصيتك.</div><textarea id="rn" rows="2" placeholder="ملاحظات (مثال: أحتاج الأدوية اليوم)"></textarea><button class="btn" onclick="sendRx()">تجهيز الطلب</button></div>
+<h2 style="margin-top:16px">حجز استشارة</h2><div class="card"><select id="cs" aria-label="نوع الاستشارة"><option>استشارة صيدلي</option><option>استشارة تمريضية</option></select><input id="cd" type="date" aria-label="اليوم"><input id="ct" type="time" aria-label="الساعة"><textarea id="cn" rows="2" placeholder="اكتب مشكلتك باختصار"></textarea><button class="btn" onclick="bookCons()">احجز الاستشارة</button></div>
+<div class="note">الاستشارة للتوجيه فقط ولا تغني عن زيارة الطبيب. في الطوارئ اتصل بالإسعاف 123.</div><button class="btn alt full" onclick="go('tips')">نصائح صحية</button>`;
+function sendRx(){if(needUser())return;done({id:newId(),type:'روشتة',items:[{n:'روشتة (الصورة تُرسل على واتساب)',q:1,p:0,m:0,rx:1}],total:0,user,note:$('rn').value,status:STATUS[0],date:new Date().toLocaleDateString('ar-EG'),ts:Date.now()})}
+function bookCons(){if(needUser())return;const d=$('cd').value,t=$('ct').value;if(!d||!t){toast('اختر اليوم والساعة');return}done({id:newId(),type:$('cs').value,items:[{n:$('cs').value,q:1,p:0,m:0}],total:0,user,when:d+' '+t,note:$('cn').value,status:STATUS[0],date:new Date().toLocaleDateString('ar-EG'),ts:Date.now()})}
+V.track=()=>{
+  const o=orders.find(x=>x.id===tkq),stt=tkSt!=null&&STATUS[tkSt]?STATUS[tkSt]:(o?o.status:null);let box='';
+  if(tkq){
+    if(stt==='ملغي')box=`<div class="note">تم إلغاء الطلب ${esc(tkq)}.</div>`;
+    else if(stt){const i=STATUS.indexOf(stt);box=`<div class="card"><b>طلب رقم ${esc(tkq)}</b>${STATUS.slice(0,4).map((s,k)=>`<div style="padding:6px 0;opacity:${k<=i?1:.45}">${k<=i?'✅':'⬜'} ${s}</div>`).join('')}</div>`}
+    else box=`<div class="note">لم نجد الطلب ${esc(tkq)} على هذا الجهاز. اسأل عنه على واتساب برقم الطلب.</div><a class="btn wa full" href="https://wa.me/${WA}?text=${encodeURIComponent('أريد معرفة حالة الطلب رقم '+tkq)}" target="_blank" rel="noopener">اسأل على واتساب</a>`}
+  return `<h2>تتبع طلبك</h2><div class="card"><input id="tk" placeholder="رقم الطلب" value="${esc(tkq)}" aria-label="رقم الطلب"><button class="btn" onclick="tkq=$('tk').value.trim().toUpperCase();tkSt=null;render()">تتبع</button></div>${box}<div class="note">نرسل لك تحديث حالة الطلب على واتساب مع رابط التتبع.</div>${orders.length?`<h2 style="margin-top:14px">طلباتي</h2>${orders.map(x=>`<div class="card row" style="margin-bottom:6px"><span>#${x.id} · ${x.type}</span><button class="btn alt sm" onclick="tkq='${x.id}';tkSt=null;render()">تتبع</button></div>`).join('')}`:''}`;
+};
+function waCust(o){let p=String(o.user.phone||'').replace(/\D/g,'');if(p.startsWith('0'))p='20'+p.slice(1);const i=STATUS.indexOf(o.status);return 'https://wa.me/'+p+'?text='+encodeURIComponent(`مرحباً ${o.user.name}، حالة طلبك رقم ${o.id}: ${o.status}.\nتتبع طلبك: ${SITE}#t-${o.id}-${i}`)}
+V.tips=()=>`<h2>نصائح صحية</h2>${TIPS.map(t=>`<div class="card" style="margin-bottom:8px">${t}</div>`).join('')}<div class="note">هذه المعلومات للتوعية فقط ولا تغني عن استشارة الطبيب.</div>`;
+V.account=()=>{const u=user||{};
+  return `<h2>حسابي</h2>${u.code?`<div class="note">كود العميل الخاص بك: <b>${esc(u.code)}</b></div>`:''}<div class="card"><input id="un" placeholder="الاسم" value="${esc(u.name||'')}"><input id="up" type="tel" inputmode="tel" placeholder="رقم الموبايل" value="${esc(u.phone||'')}"><input id="ua" placeholder="العنوان بالتفصيل" value="${esc(u.addr||'')}"><input id="ul" placeholder="رابط موقعك على الخريطة" value="${esc(u.loc||'')}">
+  <button class="btn alt sm" onclick="gps()">حدد موقعي الحالي</button> <button class="btn" onclick="saveUser()">حفظ البيانات</button></div>
+  <h2 style="margin-top:16px">طلباتي</h2>${orders.length?orders.map(o=>`<div class="card row" style="margin-bottom:6px"><div>#${o.id} · ${o.type}<div class="pc">${o.date}</div></div><div><b>${money(o.total)}</b><div class="pc">${o.status}</div></div></div>`).join(''):'<div class="note">لا توجد طلبات بعد.</div>'}`};
+function gps(){if(!navigator.geolocation){toast('المتصفح لا يدعم تحديد الموقع');return}navigator.geolocation.getCurrentPosition(p=>{$('ul').value=`https://maps.google.com/?q=${p.coords.latitude},${p.coords.longitude}`;toast('تم تحديد الموقع، اضغط حفظ')},()=>toast('لم نستطع تحديد موقعك. اسمح بالوصول للموقع وحاول مرة أخرى'))}
+function codeFor(ph){let h=0;for(const ch of ph)h=(h*31+ch.charCodeAt(0))%1679616;return 'HC-'+h.toString(36).toUpperCase().padStart(4,'0')}
+async function saveUser(){
+  const u={name:$('un').value.trim(),phone:$('up').value.trim(),addr:$('ua').value.trim(),loc:$('ul').value.trim()};
+  if(!u.name||!u.phone||!u.addr){toast('اكتب الاسم والموبايل والعنوان');return}
+  u.code=codeFor(u.phone.replace(/\D/g,''));user=u;st.set('u',u);render();toast('تم حفظ بياناتك. كودك '+u.code);
+  if(DB){try{await DB.collection('customers').doc(u.code).set(u)}catch(e){}}
+}
+/* ===== المدير: افتح الرابط مع #admin في آخره ===== */
+const all=()=>{const m={};orders.forEach(o=>m[o.id]=o);Object.values(R.o).forEach(o=>m[o.id]=o);return Object.values(m).sort((a,b)=>(b.ts||0)-(a.ts||0))};
+async function loadRemote(){
+  if(!DB)return;
+  try{const [o,c]=await Promise.all([DB.collection('orders').get(),DB.collection('customers').get()]);R.o={};o.docs.forEach(d=>R.o[d.id]=d.data());R.c=c.docs.map(d=>d.data());if(view==='admin')render()}catch(e){toast('تعذر تحميل الطلبات المشتركة')}
+}
+function analytics(){
+  const A=all(),ok=A.filter(o=>o.status!=='ملغي'),cu={},tp={};
+  R.c.forEach(u=>cu[u.code]={n:u.name,ph:u.phone,code:u.code,c:0,t:0});
+  A.forEach(o=>{const k=o.user.code||o.user.phone;cu[k]=cu[k]||{n:o.user.name,ph:o.user.phone,code:o.user.code||'-',c:0,t:0};cu[k].c++;if(o.status!=='ملغي')cu[k].t+=o.total});
+  ok.forEach(o=>o.items.forEach(i=>tp[i.n]=(tp[i.n]||0)+i.q));
+  const com=A.filter(o=>o.status==='تم التسليم').reduce((a,o)=>a+o.items.reduce((b,i)=>b+i.p*i.q*(i.m||0)/100,0),0);
+  return{A,rev:ok.reduce((a,o)=>a+o.total,0),com,cu:Object.values(cu).sort((a,b)=>b.t-a.t),tp:Object.entries(tp).sort((a,b)=>b[1]-a[1]).slice(0,5)};
+}
+const catOpts=sel=>S.c.map(c=>`<option ${c===sel?'selected':''}>${esc(c)}</option>`).join('');
+V.admin=()=>{
+  if(!admin)return `<h2>🔒 دخول المدير</h2><div class="card"><label for="au"><b>اسم المستخدم</b></label><input id="au" placeholder="اسم المستخدم" autocomplete="username" autocapitalize="none"><label for="ap"><b>كلمة المرور</b></label><input id="ap" type="password" placeholder="كلمة المرور" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()"><button class="btn" onclick="login()">دخول</button> <button class="btn alt" onclick="location.hash=''">رجوع للمتجر</button><div class="pc" style="color:var(--red)">${msg}</div></div><div class="note">هذه الصفحة للمدير فقط.</div>`;
+  const a=analytics();
+  return `${dirty?`<div class="pub row"><span>عندك تعديلات لم تُنشر</span><button class="btn sm" onclick="commit()">نشر التعديلات</button></div>`:''}
+  <h2>تحليل المتجر</h2><div class="grid"><div class="card"><div class="pc">كل الطلبات</div><b>${a.A.length}</b></div><div class="card"><div class="pc">المبيعات</div><b>${money(a.rev)}</b></div><div class="card"><div class="pc">نسبتك من المسلَّم</div><b>${money(Math.round(a.com))}</b></div><div class="card"><div class="pc">العملاء</div><b>${a.cu.length}</b></div><div class="card"><div class="pc">طلبات جديدة</div><b>${a.A.filter(o=>o.status==='جديد').length}</b></div></div>
+  ${a.tp.length?`<div class="card" style="margin-top:8px"><b>الأكثر طلباً</b>${a.tp.map(([n,c])=>`<div class="row"><span>${esc(n)}</span><span>${c}</span></div>`).join('')}</div>`:''}
+  ${DB?'':'<div class="note">طلبات العملاء تصلك على واتساب. هذه اللوحة تحلل الطلبات المسجلة على هذا الجهاز فقط، لأن حفظ بيانات العملاء في مكان مشترك يحتاج قاعدة بيانات خاصة بك.</div>'}
+  <h2 style="margin-top:14px">إضافة منتج</h2><div class="card"><input id="an" placeholder="اسم المنتج"><select id="ac" aria-label="التخصص">${catOpts()}</select><input id="anc" placeholder="أو اكتب تخصصاً جديداً (مثال: عناية بالشعر)"><input id="apr" type="number" placeholder="السعر"><input id="ad" type="number" placeholder="الخصم % (اختياري)"><input id="am" type="number" placeholder="نسبتك من البيع %"><label><input id="ar" type="checkbox" style="width:auto"> يُصرف بروشتة</label><input id="ai" type="file" accept="image/*"><button class="btn" onclick="addProd()">إضافة المنتج</button></div>
+  <h2 style="margin-top:14px">المنتجات (${S.p.length})</h2><div class="wrap"><table><tr><th>المنتج</th><th>التخصص</th><th>السعر</th><th>خصم %</th><th></th></tr>${S.p.map(p=>`<tr><td>${esc(p.n)}</td><td><select onchange="setF('p',${p.id},'c',this.value)">${catOpts(p.c)}</select></td><td><input type="number" value="${p.p}" onchange="setF('p',${p.id},'p',this.value)" aria-label="السعر"></td><td><input type="number" value="${p.d||0}" onchange="setF('p',${p.id},'d',this.value)" aria-label="الخصم"></td><td><button class="btn alt sm" onclick="del('p',${p.id})">حذف</button></td></tr>`).join('')}</table></div>
+  <h2 style="margin-top:14px">إضافة خدمة</h2><div class="card"><input id="sn2" placeholder="اسم الخدمة"><input id="st2" placeholder="وصف قصير"><input id="sp2" type="number" placeholder="السعر"><input id="sd2" type="number" placeholder="الخصم % (اختياري)"><button class="btn" onclick="addSvc()">إضافة الخدمة</button></div>
+  <div class="wrap" style="margin-top:8px"><table><tr><th>الخدمة</th><th>السعر</th><th>خصم %</th><th></th></tr>${S.s.map(s=>`<tr><td>${esc(s.n)}</td><td><input type="number" value="${s.p}" onchange="setF('s',${s.id},'p',this.value)" aria-label="السعر"></td><td><input type="number" value="${s.d||0}" onchange="setF('s',${s.id},'d',this.value)" aria-label="الخصم"></td><td><button class="btn alt sm" onclick="del('s',${s.id})">حذف</button></td></tr>`).join('')}</table></div>
+  <h2 style="margin-top:14px">الطلبات</h2>${a.A.length?a.A.map(o=>`<div class="card" style="margin-bottom:8px"><div class="row"><b>#${esc(o.id)} · ${esc(o.type)}</b><b>${money(o.total)}</b></div><div class="pc">${esc(o.user.code||'')} · ${esc(o.user.name)} · ${esc(o.user.phone)} · ${esc(o.user.addr)}${o.when?' · '+esc(o.when):''}</div><div class="pc">${o.items.map(x=>esc(x.n)+'×'+x.q).join('، ')}</div>${/^https:\/\//.test(o.user.loc||'')?`<a class="btn alt sm" href="${esc(o.user.loc)}" target="_blank" rel="noopener">فتح الموقع</a> `:''}<a class="btn alt sm" href="tel:${esc(o.user.phone)}">اتصل بالعميل</a> <a class="btn wa sm" href="${esc(waCust(o))}" target="_blank" rel="noopener">إبلاغ العميل بالحالة</a><select style="margin-top:8px" onchange="setS('${esc(o.id)}',this.value)" aria-label="حالة الطلب">${STATUS.map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></div>`).join(''):'<div class="note">لا توجد طلبات بعد.</div>'}
+  <h2 style="margin-top:14px">العملاء</h2><div class="wrap"><table><tr><th>الكود</th><th>الاسم</th><th>الهاتف</th><th>الطلبات</th><th>الإنفاق</th></tr>${a.cu.map(u=>`<tr><td>${esc(u.code)}</td><td>${esc(u.n)}</td><td>${esc(u.ph)}</td><td>${u.c}</td><td>${money(u.t)}</td></tr>`).join('')||'<tr><td colspan="5">لا يوجد عملاء بعد</td></tr>'}</table></div>
+  <button class="btn alt full" style="margin-top:14px" onclick="admin=false;try{sessionStorage.removeItem('adm')}catch(e){}location.hash='';render()">خروج</button>`};
+function login(){if($('au').value.trim().toLowerCase()===ADM[0]&&$('ap').value===ADM[1]){admin=true;try{sessionStorage.setItem('adm','1')}catch(e){}render();loadRemote()}else{msg='اسم المستخدم أو الرقم السري غير صحيح';render()}}
+function mark(){dirty=true;render()}
+function setF(k,id,f,v){const x=S[k].find(x=>x.id===id);x[f]=f==='c'?v:(+v||0);mark()}
+function del(k,id){S[k]=S[k].filter(x=>x.id!==id);mark()}
+function addSvc(){const n=$('sn2').value.trim(),p=+$('sp2').value;if(!n||!p){toast('اكتب اسم الخدمة وسعرها');return}S.s.push({id:Date.now(),n,t:$('st2').value.trim(),p,d:+$('sd2').value||0});mark()}
+function addProd(){
+  const n=$('an').value.trim(),nc=$('anc').value.trim(),c=nc||$('ac').value,p=+$('apr').value;
+  if(!n||!c||!p){toast('اكتب الاسم والتخصص والسعر');return}
+  if(!S.c.includes(c))S.c.push(c);
+  const o={id:Date.now(),n,c,p,d:+$('ad').value||0,m:+$('am').value||0,rx:$('ar').checked?1:0,e:'📦'},f=$('ai').files[0];
+  const fin2=()=>{S.p.push(o);mark();toast('أضيف المنتج، اضغط نشر التعديلات')};
+  if(!f)return fin2();
+  const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,300/im.width),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);o.img=cv.toDataURL('image/jpeg',.65);fin2()};im.onerror=fin2;im.src=r.result};r.readAsDataURL(f);
+}
+async function setS(id,s){
+  const o=all().find(x=>x.id===id);if(!o)return;o.status=s;st.set('o',orders);
+  if(DB){try{await DB.collection('orders').doc(id).update({status:s})}catch(e){}}
+  render();
+}
+async function commit(){
+  let a=null;try{a=await claude.use('artifact')}catch(e){}
+  if(!a){toast('النشر متاح لصاحب الصفحة فقط، افتحها من حسابك');return}
+  const c=document.documentElement.cloneNode(true);
+  ['app','nav','cartBox'].forEach(i=>{c.querySelector('#'+i).innerHTML=''});
+  c.querySelector('#cart').className='drawer';c.querySelector('#toast').removeAttribute('style');c.querySelector('#toast').textContent='';
+  c.querySelector('#state').textContent=JSON.stringify(S).replace(/</g,'\\u003c');
+  try{await a.publish('<!DOCTYPE html>\n'+c.outerHTML);dirty=false;toast('جاري النشر…')}catch(e){toast('تعذر النشر، حاول مرة أخرى')}
+}
+init();
+</script>
+</body>
+</html>
